@@ -1,5 +1,4 @@
-loguru
-jsonpath-ng
-pygments
-pytest
-
+loguru>=0.7.3
+jsonpath-ng>=1.7.0
+pygments>=2.19.2
+pytest>=9.0.2
